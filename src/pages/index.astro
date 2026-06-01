@@ -1,17 +1,32 @@
 ---
-
+const business = "Whippoorwill AI Consulting";
+const tagline = "Practical AI for real businesses";
 ---
-
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{business}</title>
+  </head>
+  <body>
+    <main>
+      <h1>{business}</h1>
+      <p>{tagline}</p>
+
+      <section>
+        <h2>Who I am</h2>
+        <p>[Your bio]</p>
+      </section>
+
+      <section>
+        <h2>What we do</h2>
+        <p>[Services — Front Porch Audit, Watchdog, Night Shift]</p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:you@whippoorwill.ai">you@whippoorwill.ai</a></p>
+      </section>
+    </main>
+  </body>
 </html>
